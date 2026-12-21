@@ -18,7 +18,7 @@ export const site: SiteConfig = {
     'Independent full-stack developer building websites, mobile applications, SaaS products and custom business software.',
   available: true,
 
-  email: '', // e.g. 'hello@yourdomain.com'
+  email: 'aniketfreelance0218@gmail.com',
   whatsapp: '', // e.g. '919876543210' (country code + number, digits only)
   whatsappMessage: "Hi! I came across your portfolio and I'd like to discuss a project.",
   phone: '', // e.g. '+91 98765 43210'
