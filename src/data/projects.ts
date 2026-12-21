@@ -39,7 +39,7 @@ export const projects: Project[] = [
       { title: 'Branch management', description: 'Run multiple locations from a single account.' },
       { title: 'Member mobile application', description: 'Check-in, membership status and training details on the phone.' },
     ],
-    tech: ['Node.js', 'Express.js', 'PostgreSQL', 'Prisma', 'Flutter'],
+    tech: ['Node.js', 'Express.js', 'PostgreSQL', 'Prisma', 'Flutter', 'React', 'TypeScript', 'Docker'],
     platforms: ['Owner web dashboard', 'Member mobile app', 'REST API'],
     approach: [
       {
@@ -63,6 +63,7 @@ export const projects: Project[] = [
       },
     ],
     preview: { desktop: 'gym-dashboard', mobile: 'gym-app' },
+    media: { mobile: '/projects/gymconnect-app-explore.jpg' },
   },
   {
     slug: 'class-management-system',
@@ -90,7 +91,7 @@ export const projects: Project[] = [
       { title: 'Teacher mobile application', description: 'Mark attendance and manage batches from the classroom.' },
       { title: 'Institute website', description: 'A public website for the institute to present its courses.' },
     ],
-    tech: [], // Add the stack you used, e.g. ['Node.js', 'PostgreSQL', 'Flutter']
+    tech: ['React', 'TypeScript', 'Node.js', 'Express.js', 'PostgreSQL', 'Prisma', 'Flutter', 'Docker'],
     platforms: ['Admin web panel', 'Parent & student app', 'Teacher app', 'Institute website'],
     approach: [
       {
@@ -137,7 +138,7 @@ export const projects: Project[] = [
       { title: 'Video lectures', description: 'Lecture content alongside notes and practice.' },
       { title: 'ATS resume builder', description: 'Build clean, ATS-friendly resumes from structured inputs.' },
     ],
-    tech: [], // Add the stack you used
+    tech: ['React', 'TypeScript', 'NestJS', 'PostgreSQL', 'Prisma', 'Redis', 'Docker'],
     platforms: ['Web platform'],
     approach: [
       {

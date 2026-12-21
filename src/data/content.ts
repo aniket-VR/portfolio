@@ -129,8 +129,7 @@ export const techStack: TechGroup[] = [
   { label: 'Frontend', items: ['React', 'TypeScript', 'JavaScript', 'Flutter'] },
   { label: 'Backend', items: ['Node.js', 'Express.js', 'Python', 'REST APIs'] },
   { label: 'Database', items: ['PostgreSQL', 'Prisma ORM', 'SQL'] },
-  // Add 'Docker' here only if it reflects your real experience.
-  { label: 'Tools', items: ['Git', 'GitHub'] },
+  { label: 'Tools', items: ['Git', 'GitHub', 'Docker'] },
 ]
 
 export const reasons = [

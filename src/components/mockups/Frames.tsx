@@ -94,7 +94,10 @@ export function PhoneFrame({
       <div className="relative overflow-hidden rounded-[2rem] bg-[#0E1114]">
         <div className="absolute left-1/2 top-2 z-10 h-[18px] w-[30%] -translate-x-1/2 rounded-full bg-black" />
         {image ? (
-          <img src={image} alt="" loading="lazy" decoding="async" className="block w-full" />
+          // Real screenshots usually lack a status bar: leave room for the notch.
+          <div className="bg-[#0A0B0A] pt-[11%]">
+            <img src={image} alt="" loading="lazy" decoding="async" className="block w-full" />
+          </div>
         ) : (
           <Scaled width={390} height={820}>
             {children}
