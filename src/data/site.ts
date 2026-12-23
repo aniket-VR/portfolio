@@ -25,7 +25,7 @@ export const site: SiteConfig = {
 
   socials: {
     linkedin: '', // e.g. 'https://www.linkedin.com/in/your-handle'
-    github: '', // e.g. 'https://github.com/your-handle'
+    github: 'https://github.com/aniket-VR',
     instagram: 'https://www.instagram.com/buildwithaniket1/',
   },
 }
