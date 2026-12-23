@@ -24,7 +24,7 @@ export const site: SiteConfig = {
   phone: '', // e.g. '+91 98765 43210'
 
   socials: {
-    linkedin: '', // e.g. 'https://www.linkedin.com/in/your-handle'
+    linkedin: 'https://www.linkedin.com/in/aniket-rohokale/',
     github: 'https://github.com/aniket-VR',
     instagram: 'https://www.instagram.com/buildwithaniket1/',
   },
